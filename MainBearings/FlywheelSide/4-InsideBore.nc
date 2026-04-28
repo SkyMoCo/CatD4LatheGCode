@@ -56,7 +56,7 @@
 (Flood = On)
 
 (Rough CSS = 200 feet/minute - lower for chip control)
-(Rough Feed inches/revolution = 0.0120 - higher for shorter chips)
+(Rough Feed inches/revolution = 0.0160 - higher for shorter chips)
 (ID roughing depth of cut = 0.0248)
 
 (Finish CSS = 520 feet/minute)
@@ -88,7 +88,7 @@ T0404
 (CSS, Spindle - feet/minute, Maximum RPM)
 G96 S 200 D 800
 (Feed Rate - inches/revolution)
-G95 F 0.0120 (Units per Revolution Mode)
+G95 F 0.0160 (Units per Revolution Mode)
 
 M8 (Flood Coolant ON)
 M3 (Spindle ON, Forward)
@@ -102,96 +102,128 @@ G0 Z 0.0200
 
 (ID 1)
 G0 X -1.0496
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.0000
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 2)
 G0 X -1.0992
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.0496
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 3)
 G0 X -1.1488
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.0992
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 4)
 G0 X -1.1984
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.1488
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 5)
 G0 X -1.2480
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.1984
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 6)
 G0 X -1.2976
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.2480
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 7)
 G0 X -1.3472
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.2976
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 8)
 G0 X -1.3968
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.3472
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 9)
 G0 X -1.4464
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.3968
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 10)
 G0 X -1.4960
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.4464
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 11)
 G0 X -1.5456
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.4960
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 12)
 G0 X -1.5952
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.5456
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 13)
 G0 X -1.6448
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.5952
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 14)
 G0 X -1.6944
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.6448
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 15)
 G0 X -1.7440
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.6944
 G0 Z 0.1000 (Retract for chip break)
 
 (ID 16)
 G0 X -1.7936
+G1 Z -1.3750
+G0 Z -1.2750
 G1 Z -2.7500
 G1 X -1.7440
 G0 Z 0.1000 (Retract for chip break)
