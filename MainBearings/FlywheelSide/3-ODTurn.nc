@@ -101,6 +101,10 @@ G1 Z -1.8980
 G1 X -2.3361
 G0 Z 0.0100
 
+(Full retract for chip clean)
+G0 X -2.5200 Z 0.5000
+G4 P2.0 (Pause for chip cleanup)
+
 (Set Finishing Parameters)
 (CSS, Spindle - feet/minute, Maximum RPM)
 G96 S 320 D 630

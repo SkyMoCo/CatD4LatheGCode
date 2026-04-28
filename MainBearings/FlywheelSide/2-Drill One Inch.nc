@@ -1,4 +1,4 @@
-(Drilling G-code generated: Tue Apr 21 23:27:34 2026  <v1>)
+(Drilling G-code generated: Sat Apr 25 11:27:24 2026  <v1>)
 (PathPilot Version: 2.14.0)
 (Description = 2-Drill One Inch)
 (Material = Aluminum : 6061)
@@ -16,9 +16,9 @@
 (Feed isinches/revolution = 0.0053)
 
 (Z Start Location = 0.0000)
-(Z End Location = -2.7500)
+(Z End Location = -2.8500)
 (Tool Clearance = 0.1000)
-(Hole Depth = 2.7500)
+(Hole Depth = 2.8500)
 (Peck Depth = 0.1250)
 (Hole Bottom Dwell = 0.00)
 
@@ -44,123 +44,123 @@ M8 (Flood Coolant ON)
 M3 (Spindle ON, Forward)
 
 (Number of pecks = 23)
-(Adjusted peck depth = 0.1196)
+(Adjusted peck depth = 0.1239)
 
 G0 X 0.0000
 G0 Z 0.1000
 
 (Peck - Pass 1)
-G1 Z -0.1196
+G1 Z -0.1239
 G0 Z 0.1000
-G0 Z -0.1096
+G0 Z -0.1139
 
 (Peck - Pass 2)
-G1 Z -0.2391
+G1 Z -0.2478
 G0 Z 0.1000
-G0 Z -0.2291
+G0 Z -0.2378
 
 (Peck - Pass 3)
-G1 Z -0.3587
+G1 Z -0.3717
 G0 Z 0.1000
-G0 Z -0.3487
+G0 Z -0.3617
 
 (Peck - Pass 4)
-G1 Z -0.4783
+G1 Z -0.4957
 G0 Z 0.1000
-G0 Z -0.4683
+G0 Z -0.4857
 
 (Peck - Pass 5)
-G1 Z -0.5978
+G1 Z -0.6196
 G0 Z 0.1000
-G0 Z -0.5878
+G0 Z -0.6096
 
 (Peck - Pass 6)
-G1 Z -0.7174
+G1 Z -0.7435
 G0 Z 0.1000
-G0 Z -0.7074
+G0 Z -0.7335
 
 (Peck - Pass 7)
-G1 Z -0.8370
+G1 Z -0.8674
 G0 Z 0.1000
-G0 Z -0.8270
+G0 Z -0.8574
 
 (Peck - Pass 8)
-G1 Z -0.9565
+G1 Z -0.9913
 G0 Z 0.1000
-G0 Z -0.9465
+G0 Z -0.9813
 
 (Peck - Pass 9)
-G1 Z -1.0761
+G1 Z -1.1152
 G0 Z 0.1000
-G0 Z -1.0661
+G0 Z -1.1052
 
 (Peck - Pass 10)
-G1 Z -1.1957
+G1 Z -1.2391
 G0 Z 0.1000
-G0 Z -1.1857
+G0 Z -1.2291
 
 (Peck - Pass 11)
-G1 Z -1.3152
+G1 Z -1.3630
 G0 Z 0.1000
-G0 Z -1.3052
+G0 Z -1.3530
 
 (Peck - Pass 12)
-G1 Z -1.4348
+G1 Z -1.4870
 G0 Z 0.1000
-G0 Z -1.4248
+G0 Z -1.4770
 
 (Peck - Pass 13)
-G1 Z -1.5543
+G1 Z -1.6109
 G0 Z 0.1000
-G0 Z -1.5443
+G0 Z -1.6009
 
 (Peck - Pass 14)
-G1 Z -1.6739
+G1 Z -1.7348
 G0 Z 0.1000
-G0 Z -1.6639
+G0 Z -1.7248
 
 (Peck - Pass 15)
-G1 Z -1.7935
+G1 Z -1.8587
 G0 Z 0.1000
-G0 Z -1.7835
+G0 Z -1.8487
 
 (Peck - Pass 16)
-G1 Z -1.9130
+G1 Z -1.9826
 G0 Z 0.1000
-G0 Z -1.9030
+G0 Z -1.9726
 
 (Peck - Pass 17)
-G1 Z -2.0326
+G1 Z -2.1065
 G0 Z 0.1000
-G0 Z -2.0226
+G0 Z -2.0965
 
 (Peck - Pass 18)
-G1 Z -2.1522
+G1 Z -2.2304
 G0 Z 0.1000
-G0 Z -2.1422
+G0 Z -2.2204
 
 (Peck - Pass 19)
-G1 Z -2.2717
+G1 Z -2.3543
 G0 Z 0.1000
-G0 Z -2.2617
+G0 Z -2.3443
 
 (Peck - Pass 20)
-G1 Z -2.3913
+G1 Z -2.4783
 G0 Z 0.1000
-G0 Z -2.3813
+G0 Z -2.4683
 
 (Peck - Pass 21)
-G1 Z -2.5109
+G1 Z -2.6022
 G0 Z 0.1000
-G0 Z -2.5009
+G0 Z -2.5922
 
 (Peck - Pass 22)
-G1 Z -2.6304
+G1 Z -2.7261
 G0 Z 0.1000
-G0 Z -2.6204
+G0 Z -2.7161
 
 (Finish - Pass 23)
-G1 Z -2.7500
+G1 Z -2.8500
 G4 P 0.0000
 
 G0 Z 0.1000

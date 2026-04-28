@@ -5,6 +5,7 @@
 (  Part     : Main Bearing Housing - Flywheel   )
 (  Material : Aluminum 6061                     )
 (  Feature  : ID bore from 1.0000 to 1.7975 dia )
+(           : + Inside chamfer at face (crank)  )
 (  Depth    : 2.750 inches (through hole)       )
 (------------------------------------------------)
 (  Bearing Detail : Plain sleeve bearing        )
@@ -54,8 +55,8 @@
 (Tool Radius = 0.0158)
 (Flood = On)
 
-(Rough CSS = 290 feet/minute)
-(Rough Feed inches/revolution = 0.0070)
+(Rough CSS = 200 feet/minute - lower for chip control)
+(Rough Feed inches/revolution = 0.0120 - higher for shorter chips)
 (ID roughing depth of cut = 0.0248)
 
 (Finish CSS = 520 feet/minute)
@@ -85,9 +86,9 @@ T0404
 
 (Set Roughing Parameters)
 (CSS, Spindle - feet/minute, Maximum RPM)
-G96 S 290 D 1100
+G96 S 200 D 800
 (Feed Rate - inches/revolution)
-G95 F 0.0070 (Units per Revolution Mode)
+G95 F 0.0120 (Units per Revolution Mode)
 
 M8 (Flood Coolant ON)
 M3 (Spindle ON, Forward)
@@ -103,97 +104,102 @@ G0 Z 0.0200
 G0 X -1.0496
 G1 Z -2.7500
 G1 X -1.0000
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 2)
 G0 X -1.0992
 G1 Z -2.7500
 G1 X -1.0496
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 3)
 G0 X -1.1488
 G1 Z -2.7500
 G1 X -1.0992
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 4)
 G0 X -1.1984
 G1 Z -2.7500
 G1 X -1.1488
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 5)
 G0 X -1.2480
 G1 Z -2.7500
 G1 X -1.1984
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 6)
 G0 X -1.2976
 G1 Z -2.7500
 G1 X -1.2480
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 7)
 G0 X -1.3472
 G1 Z -2.7500
 G1 X -1.2976
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 8)
 G0 X -1.3968
 G1 Z -2.7500
 G1 X -1.3472
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 9)
 G0 X -1.4464
 G1 Z -2.7500
 G1 X -1.3968
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 10)
 G0 X -1.4960
 G1 Z -2.7500
 G1 X -1.4464
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 11)
 G0 X -1.5456
 G1 Z -2.7500
 G1 X -1.4960
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 12)
 G0 X -1.5952
 G1 Z -2.7500
 G1 X -1.5456
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 13)
 G0 X -1.6448
 G1 Z -2.7500
 G1 X -1.5952
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 14)
 G0 X -1.6944
 G1 Z -2.7500
 G1 X -1.6448
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 15)
 G0 X -1.7440
 G1 Z -2.7500
 G1 X -1.6944
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
 
 (ID 16)
 G0 X -1.7936
 G1 Z -2.7500
 G1 X -1.7440
-G0 Z 0.0200
+G0 Z 0.1000 (Retract for chip break)
+
+(Full retract for chip clean)
+G0 X -0.9900 Z 0.5000
+(MSG: Rough complete - Clean chips, then press START)
+M1 (Optional stop - press start to continue)
 
 (Set Finishing Parameters)
 (CSS, Spindle - feet/minute, Maximum RPM)
@@ -223,6 +229,14 @@ G1 Z -2.7500
 G4 P0.5
 G1 X -1.7936
 G0 Z 0.0200
+
+(Inside chamfer at face - crank side)
+(Remove 0.075 from bore, radius shoulder)
+G0 X -1.7975 Z 0.0100
+G1 X -1.8725 Z 0.0600
+G0 Z 0.0100
+G1 X -1.7975 Z -0.1000
+G0 Z 0.0600
 
 G0 X -0.9900 Z 0.0200
 
