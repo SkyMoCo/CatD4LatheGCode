@@ -4,7 +4,7 @@
 (================================================)
 (  Part     : Main Bearing Housing - Flywheel   )
 (  Material : Aluminum 6061                     )
-(  Feature  : ID bore from 1.0000 to 1.7975 dia )
+(  Feature  : ID bore from 1.0000 to 1.7955 dia)
 (           : + Inside chamfer at face (crank)  )
 (  Depth    : 2.750 inches (through hole)       )
 (------------------------------------------------)
@@ -14,7 +14,7 @@
 (  Bore compress  : 0.002 to 0.003 on press fit )
 (  Running clr    : 0.0065 to 0.0075  spec:     )
 (                   best .005-.0085, max .015   )
-(  Machined bore  : 1.7975 dia                  )
+(  Machined bore  : 1.7955 dia                  )
 (------------------------------------------------)
 (  Tool     : Carbide Boring Bar - T04          )
 (  Insert   : CCGT09T304-AK                     )
@@ -64,7 +64,7 @@
 (Finish Depth of Cut = 0.0020)
 
 (Initial Diameter = -1.0000)
-(Final Diameter = -1.7975)
+(Final Diameter = -1.7955)
 (Z Start Location = 0.0100)
 (Z End  Location = -2.7500)
 (Tool Clearance = 0.0100)
@@ -208,7 +208,7 @@ G96 S 520 D 1100
 G95 F 0.0030 (Units per Revolution Mode)
 
 G0 X -1.7936 Z 0.0200
-G1 X -1.7975
+G1 X -1.7955
 G1 Z -2.7500
 G1 X -1.7936
 G0 Z 0.0200
@@ -216,7 +216,7 @@ G0 Z 0.0200
 (Spring pass 1)
 G95 F 0.0020
 G0 X -1.7936 Z 0.0200
-G1 X -1.7975
+G1 X -1.7955
 G1 Z -2.7500
 G4 P0.5
 G1 X -1.7936
@@ -224,7 +224,7 @@ G0 Z 0.0200
 
 (Spring pass 2)
 G0 X -1.7936 Z 0.0200
-G1 X -1.7975
+G1 X -1.7955
 G1 Z -2.7500
 G4 P0.5
 G1 X -1.7936
@@ -232,10 +232,10 @@ G0 Z 0.0200
 
 (Inside chamfer at face - crank side)
 (Remove 0.075 from bore, radius shoulder)
-G0 X -1.7975 Z 0.0100
-G1 X -1.8725 Z 0.0600
+G0 X -1.7955 Z 0.0100
+G1 X -1.8705 Z 0.0600
 G0 Z 0.0100
-G1 X -1.7975 Z -0.1000
+G1 X -1.7955 Z -0.1000
 G0 Z 0.0600
 
 G0 X -0.9900 Z 0.0200
